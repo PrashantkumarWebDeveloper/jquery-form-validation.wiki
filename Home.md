@@ -2,7 +2,7 @@ This plugin is based on jQuery library and helps in validating html forms. Plugi
 
 ## Getting Started/Quick Start Guide:
 
-Take a look to the following code first:
+Link jquery.js and validation.js in your page. Now write (or copy + paste) following code(for sample):
 
 ```html
 <!DOCTYPE html>
@@ -34,3 +34,4 @@ Take a look to the following code first:
   var app= validationJs(“#myForm”);
  </script>
  ```
+Now you are done. Test it by putting invalid inputs.
