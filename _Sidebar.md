@@ -1,0 +1,2 @@
+* Home
+* Explore Plugin
